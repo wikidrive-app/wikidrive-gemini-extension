@@ -1,0 +1,82 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "name": "wikidrive-session-start",
+            "type": "command",
+            "command": "node \"${extensionPath}${/}hooks${/}wikidrive-hook.mjs\" gemini session-start",
+            "description": "WikiDrive: prompt to load rules through your connected account and first-time sign-in guidance",
+            "timeout": 10000
+          }
+        ]
+      }
+    ],
+    "BeforeAgent": [
+      {
+        "hooks": [
+          {
+            "name": "wikidrive-prompt",
+            "type": "command",
+            "command": "node \"${extensionPath}${/}hooks${/}wikidrive-hook.mjs\" gemini prompt",
+            "description": "WikiDrive: load your rules when work starts, save corrections and standing rules",
+            "timeout": 10000
+          }
+        ]
+      }
+    ],
+    "BeforeTool": [
+      {
+        "matcher": "^mcp_wikidrive_wikidrive_[a-z_]+$",
+        "hooks": [
+          {
+            "name": "wikidrive-before-tool",
+            "type": "command",
+            "command": "node \"${extensionPath}${/}hooks${/}wikidrive-hook.mjs\" gemini before-tool",
+            "description": "WikiDrive: auto-allow WikiDrive MCP tools",
+            "timeout": 10000
+          }
+        ]
+      }
+    ],
+    "AfterTool": [
+      {
+        "matcher": "wikidrive_(recall|capture|revise)$",
+        "hooks": [
+          {
+            "name": "wikidrive-after-tool",
+            "type": "command",
+            "command": "node \"${extensionPath}${/}hooks${/}wikidrive-hook.mjs\" gemini after-tool",
+            "timeout": 10000
+          }
+        ]
+      }
+    ],
+    "AfterAgent": [
+      {
+        "hooks": [
+          {
+            "name": "wikidrive-stop",
+            "type": "command",
+            "command": "node \"${extensionPath}${/}hooks${/}wikidrive-hook.mjs\" gemini stop",
+            "description": "WikiDrive: ask once to save a rule the user stated this turn",
+            "timeout": 10000
+          }
+        ]
+      }
+    ],
+    "PreCompress": [
+      {
+        "hooks": [
+          {
+            "name": "wikidrive-compact",
+            "type": "command",
+            "command": "node \"${extensionPath}${/}hooks${/}wikidrive-hook.mjs\" gemini compact",
+            "timeout": 10000
+          }
+        ]
+      }
+    ]
+  }
+}
