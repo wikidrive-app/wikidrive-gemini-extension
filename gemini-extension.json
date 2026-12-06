@@ -1,7 +1,7 @@
 {
   "name": "wikidrive",
-  "version": "1.7.0",
-  "description": "Your working know-how as a structured personal AI agent across connected AIs. Gemini CLI loads your WikiDrive prompt and saves judgment criteria, procedures and boundaries to your private Know-How Graph.",
+  "version": "1.7.1",
+  "description": "Your AI forgets. WikiDrive doesn't. Say how you work once; Gemini CLI, ChatGPT, Claude and Cursor remember it.",
   "mcpServers": {
     "wikidrive": {
       "url": "https://wikidrive.app/mcp",
