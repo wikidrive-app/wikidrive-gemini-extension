@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// WikiDrive hooks in Node (plugin 1.7.0), for apps that cannot run the sh hooks: Gemini CLI on every OS (it runs hooks
+// WikiDrive hooks in Node (plugin 1.8.0), for apps that cannot run the sh hooks: Gemini CLI on every OS (it runs hooks
 // with PowerShell on Windows) and Codex on Windows (cmd.exe). It does what plugin/claude-code/hooks/*.sh do, with the
 // same cue words (plugin/cues.json), the same notes and the same marker files; plugin/test-hooks.mjs runs both through
 // the same cases. Runs only on this computer: no network; prints nothing on errors and always exits 0.
