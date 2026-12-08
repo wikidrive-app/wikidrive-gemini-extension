@@ -1,12 +1,12 @@
 {
   "name": "wikidrive",
-  "version": "1.8.0",
-  "description": "Your AI forgets. WikiDrive doesn't. Say how you work once; Gemini CLI, ChatGPT, Claude, Cursor and Codex remember it in your private My Drive and Know-How Graph.",
+  "version": "1.8.1",
+  "description": "Shareable Cloud LLM Wiki for Gemini CLI, ChatGPT, Claude & Cursor. Keep rules and docs private or share by link; every save includes a live wiki link and 1-step undo.",
   "mcpServers": {
     "wikidrive": {
       "url": "https://wikidrive.app/mcp",
       "type": "http",
-      "description": "WikiDrive: your prompts, rules and documents",
+      "description": "WikiDrive: Shareable Cloud LLM Wiki (rules, templates, and docs)",
       "timeout": 30000
     }
   }
