@@ -1,6 +1,6 @@
 {
   "name": "wikidrive",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "description": "Shareable Cloud LLM Wiki for Gemini CLI, ChatGPT, Claude & Cursor. Keep rules and docs private or share by link; every save includes a live wiki link and 1-step undo.",
   "mcpServers": {
     "wikidrive": {
