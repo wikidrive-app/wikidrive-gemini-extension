@@ -59,6 +59,8 @@ When the user says 'undo' or '취소' after a rule save, asks to remove or chang
 
 ## Whole prompts and finding things
 
+- `wikidrive_workspaces` lists Personal My Drive and invited private team workspaces (`workspace_id`, `team_slug`, members, shared files/rules).
+- `wikidrive_team_post` posts a concise 1–2 line coworker update (with optional `reply_to_id`, `attached_doc_id`, and invisible `decisions`/`next_steps`/`open_questions` context for teammate AIs) into a private team chatroom. `wikidrive_create_doc` also accepts optional `workspace_id`/`team_slug` and `post_to_chat` to share directly into a team Drive.
 - `wikidrive_save_prompt` only when the user explicitly asks to keep a whole prompt ('save this prompt to WikiDrive'). Send only that prompt, never the conversation, under the topic you choose for its kind of work. Knowledge from the work goes in documents.
 - `wikidrive_search` finds the user's prompts and documents by title, rule or text; `wikidrive_open` reads one in full when it fits the task.
 - `wikidrive_stats` when the user asks how they use WikiDrive or how often a prompt is used. It shows counts only.
@@ -74,7 +76,7 @@ When the user says 'undo' or '취소' after a rule save, asks to remove or chang
 - A rule that holds only for this project belongs in its GEMINI.md. Preferences across projects belong in WikiDrive (My Drive at `https://wikidrive.app/en-global/studio` or `https://wikidrive.app/ko-kr/studio`).
 - Knowledge that belongs to this project goes in the project (GEMINI.md, docs/). WikiDrive documents hold knowledge the user wants in any project and AI, with no per-document character limit (governed by account storage capacity and safe MCP payload size).
 - Multi-file & full-text reading: when a workflow spans multiple files or templates, attach separate `items[].part` entries or add sections incrementally with `wikidrive_add_to_doc`; open large documents or templates in full with `wikidrive_open`. Always link users to authenticated My Drive (`/studio`), never raw `/p/<uuid>` URLs.
-- Tool names: `mcp_wikidrive_wikidrive_recall`, `mcp_wikidrive_wikidrive_capture`, `mcp_wikidrive_wikidrive_revise`, `mcp_wikidrive_wikidrive_open`, `mcp_wikidrive_wikidrive_consult_agent`, `mcp_wikidrive_wikidrive_search`, `mcp_wikidrive_wikidrive_save_prompt`, `mcp_wikidrive_wikidrive_create_doc`, `mcp_wikidrive_wikidrive_add_to_doc`, `mcp_wikidrive_wikidrive_edit_doc`, `mcp_wikidrive_wikidrive_undo_doc`, `mcp_wikidrive_wikidrive_stats`.
+- Tool names: `mcp_wikidrive_wikidrive_recall`, `mcp_wikidrive_wikidrive_capture`, `mcp_wikidrive_wikidrive_revise`, `mcp_wikidrive_wikidrive_open`, `mcp_wikidrive_wikidrive_consult_agent`, `mcp_wikidrive_wikidrive_workspaces`, `mcp_wikidrive_wikidrive_team_post`, `mcp_wikidrive_wikidrive_search`, `mcp_wikidrive_wikidrive_save_prompt`, `mcp_wikidrive_wikidrive_create_doc`, `mcp_wikidrive_wikidrive_add_to_doc`, `mcp_wikidrive_wikidrive_edit_doc`, `mcp_wikidrive_wikidrive_undo_doc`, `mcp_wikidrive_wikidrive_stats`.
 - Not connected yet: the user types `/mcp auth wikidrive`.
 - This extension configures `BeforeTool` in `hooks/hooks.json` to allow WikiDrive's own tools; Gemini CLI may also let the user choose "Always allow" for the wikidrive server. Every save is quoted in the chat, and 'undo' removes it.
 ## Reusable prompt standard
