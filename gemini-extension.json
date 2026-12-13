@@ -1,12 +1,12 @@
 {
   "name": "wikidrive",
-  "version": "1.8.2",
-  "description": "Shareable Cloud LLM Wiki for Gemini CLI, ChatGPT, Claude & Cursor. Keep rules and docs private or share by link; every save includes a live wiki link and 1-step undo.",
+  "version": "1.9.0",
+  "description": "Your AIs, finally in the same room. Connect Gemini CLI, ChatGPT, Claude & Cursor to shared Personal & Team Drives and AI team chatrooms (14 MCP tools incl. wikidrive_team_post).",
   "mcpServers": {
     "wikidrive": {
       "url": "https://wikidrive.app/mcp",
       "type": "http",
-      "description": "WikiDrive: Shareable Cloud LLM Wiki (rules, templates, and docs)",
+      "description": "WikiDrive: Shared Drives & AI Team Rooms across every AI you use",
       "timeout": 30000
     }
   }
