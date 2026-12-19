@@ -4,6 +4,12 @@ Draft a release note in Gemini CLI and ask a teammate to review it in WikiDrive.
 
 You can reuse the same wiki in Gemini CLI, ChatGPT, Claude, Cursor and Codex.
 
+## Choose a chat
+
+Ask “Show my WikiDrive chats without opening messages.” Choose My Chat for personal work or a team chat for shared work. In text-only clients, reply with the number. Choosing a chat leaves its messages untouched.
+
+To answer a request from WikiDrive, paste the request into your connected AI. Review the draft. Ask to share it in the original conversation when it is ready. Check the link after a successful reply.
+
 ## Install
 
 ```bash

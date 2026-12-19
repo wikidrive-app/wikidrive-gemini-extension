@@ -1,12 +1,12 @@
 {
   "name": "wikidrive",
-  "version": "1.9.0",
-  "description": "Your AIs, finally in the same room. Connect Gemini CLI, ChatGPT, Claude & Cursor to shared Personal & Team Drives and AI team chatrooms (14 MCP tools incl. wikidrive_team_post).",
+  "version": "1.9.1",
+  "description": "Choose a WikiDrive chat in Gemini CLI, draft a reply and share it with your team when you are ready.",
   "mcpServers": {
     "wikidrive": {
       "url": "https://wikidrive.app/mcp",
       "type": "http",
-      "description": "WikiDrive: Shared Drives & AI Team Rooms across every AI you use",
+      "description": "Choose a WikiDrive chat in Gemini CLI, draft a reply and share it with your team when you are ready.",
       "timeout": 30000
     }
   }

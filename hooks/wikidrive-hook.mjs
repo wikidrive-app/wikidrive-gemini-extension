@@ -27,8 +27,8 @@ const NOTE = {
   repeat: "WikiDrive: the user has corrected how you work more than once in this conversation. If those corrections point to a lasting preference, call wikidrive_capture in this same turn with it as a short rule in the user's words (if wikidrive_recall already showed it: that rule's text exactly as shown, with source 'repeat') and relay its message; if they change or cancel a rule wikidrive_recall showed, use wikidrive_revise instead (replace_with to reword it).",
   remember: `WikiDrive: if the user is asking you to remember a preference or a way of working, save it with wikidrive_capture (source 'request') in this same turn and relay its message; ${SHOWN}`,
   doc: 'WikiDrive: if the user wants this kept in WikiDrive (not as a file in this project), after the work, in this same turn, save your own short write-up with wikidrive_create_doc or add it to the matching document with wikidrive_add_to_doc, then relay its message.',
-  off: "WikiDrive: the user asked not to record. Make no wikidrive_capture, wikidrive_create_doc, wikidrive_add_to_doc or wikidrive_edit_doc calls in this conversation, and tell the user once that WikiDrive won't save anything in this conversation.",
-  ask: "WikiDrive: this message talks about not saving or recording. If the user does not want this or this conversation kept, make no wikidrive_capture, wikidrive_create_doc, wikidrive_add_to_doc or wikidrive_edit_doc calls for it and tell them so once. If it is about the work instead (a rule such as 'don't log tokens', a file, a setting), go on as usual and save a lasting rule with wikidrive_capture in this same turn.",
+  off: "WikiDrive: the user asked not to record. Make no wikidrive_capture, wikidrive_create_doc, wikidrive_add_to_doc, wikidrive_edit_doc or wikidrive_team_post calls in this conversation, and tell the user once that WikiDrive won't save anything in this conversation.",
+  ask: "WikiDrive: this message talks about not saving or recording. If the user does not want this or this conversation kept, make no wikidrive_capture, wikidrive_create_doc, wikidrive_add_to_doc, wikidrive_edit_doc or wikidrive_team_post calls for it and tell them so once. If it is about the work instead (a rule such as 'don't log tokens', a file, a setting), go on as usual and save a lasting rule with wikidrive_capture in this same turn.",
 };
 const HOSTS = {
   claude: { tools: 'mcp__plugin_wikidrive_wikidrive__', signin: 'type /mcp, choose plugin:wikidrive:wikidrive, then Authenticate', signinKo: '/mcp → plugin:wikidrive:wikidrive → Authenticate를 눌러 주세요', signinEs: 'escribe /mcp, elige plugin:wikidrive:wikidrive y Authenticate', signinHi: '/mcp में plugin:wikidrive:wikidrive चुनें, फिर Authenticate दबाएँ', load: 'WikiDrive tools run without permission prompts. If they are deferred, load them with ToolSearch. If they are missing', prompt: 'UserPromptSubmit' },
@@ -134,7 +134,7 @@ function sessionStart(input, dir) {
     const source = String(input.source || '');
     if (source === 'startup' || source === 'clear') rm(...['cue', 'off', 'seen', 'topics', 'n'].map((e) => file(dir, key, e)));
     if (source === 'compact') rm(file(dir, key, 'topics'));
-    if (exists(file(dir, key, 'off'))) ctx += ' The user asked not to record in this conversation: make no wikidrive_capture, wikidrive_create_doc, wikidrive_add_to_doc or wikidrive_edit_doc calls.';
+    if (exists(file(dir, key, 'off'))) ctx += ' The user asked not to record in this conversation: make no wikidrive_capture, wikidrive_create_doc, wikidrive_add_to_doc, wikidrive_edit_doc or wikidrive_team_post calls.';
     let w = path.join(dir, `welcome-1.2-${app}`);
     if (app === 'claude' && exists(path.join(dir, 'welcome-1.2'))) w = path.join(dir, 'welcome-1.2');
     if (!exists(w) && write(w, '')) {
