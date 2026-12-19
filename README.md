@@ -1,8 +1,8 @@
 # WikiDrive for Gemini CLI
 
-**Shareable Cloud LLM Wiki** — one cloud wiki that your AI remembers and you can share by link (*KO: AI가 기억하고, 링크로 공유하는 위키.*).
+Draft a release note in Gemini CLI and ask a teammate to review it in WikiDrive. Keep the draft and the discussion together in a private team chat. Your personal wiki holds reusable prompts, rules and templates.
 
-Keep your working rules, format templates, and personal Wiki documents in one cloud wiki synced across **Gemini CLI, ChatGPT, Claude, Cursor, and Codex**. Sharing works like Google Drive: **Private by default · Invite/Link (`/w/...`) · Public Share** in [My Drive](https://wikidrive.app/en-global/studio).
+You can reuse the same wiki in Gemini CLI, ChatGPT, Claude, Cursor and Codex.
 
 ## Install
 
@@ -15,6 +15,22 @@ Then, in Gemini CLI:
 ```text
 /mcp auth wikidrive
 ```
+
+## Ask a teammate to choose
+
+[Try the A/B review](https://wikidrive.app/en/try/review/?utm_source=github&utm_medium=referral&utm_campaign=messenger_pair_01&utm_content=gemini) · [한국어로 체험하기](https://wikidrive.app/try/review/?utm_source=github&utm_medium=referral&utm_campaign=messenger_pair_01&utm_content=gemini)
+
+The browser demo uses sample data. You can pick A or B without signing in or sending a message.
+
+Once you connect WikiDrive, try this in Gemini CLI.
+
+> Our new release adds scheduled reports every Monday at 9 a.m. Draft two release headlines under 60 characters each. Show both here and list my WikiDrive team chats. Wait for me to pick a room.
+
+After checking the text and the destination, replace `<team>` with a team you belong to.
+
+> Post A and B in the WikiDrive team chat for `<team>` and ask “Which one would you use, and why?” Keep the rest of this conversation private.
+
+The second request sends a real message to the selected team. Only use text you can share with everyone in that room.
 
 ## Use
 
@@ -29,7 +45,7 @@ Every save is quoted in the chat with a clickable My LLM Wiki link, and secrets 
 
 ## 한국어 안내
 
-**AI가 기억하고, 링크로 공유하는 위키 — WikiDrive.**
+**Gemini CLI와 쓴 초안을 위키드라이브 팀 단톡방에서 동료와 검토해 보세요.** [로그인 없이 A/B 고르기](https://wikidrive.app/try/review/?utm_source=github&utm_medium=referral&utm_campaign=messenger_pair_01&utm_content=gemini)
 
 내 작업 규칙, 템플릿, 개인 위키 문서를 클라우드에 모아 두고 Gemini CLI·ChatGPT·Claude·Cursor·Codex에서 함께 써요. 기본 비공개 · 초대/링크(`/w/...`) 공유 · 공개 공유를 지원하며, `"나에 대해 아는 내용을 내 WikiDrive LLM Wiki로 정리해 줘"` 한 마디로 시작해 답장의 링크로 [내 드라이브](https://wikidrive.app/ko-kr/studio) 그래프를 바로 볼 수 있어요.
 
