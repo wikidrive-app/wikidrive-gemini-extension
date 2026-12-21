@@ -47,7 +47,13 @@ The second request sends a real message to the selected team. Only use text you 
 | `"Draft this week's report."` (any connected AI) | Applies your saved rules and templates |
 | `"undo"` | Rolls back the latest save in one step |
 
-Every save is quoted in the chat with a clickable My LLM Wiki link, and secrets are masked automatically. Hooks run locally (Node.js) and send nothing over the network.
+## Core workflows
+
+1. **Choose a chat first:** When the destination is ambiguous, Gemini calls `wikidrive_workspaces` and asks which chat to use (My Chat, DM, or team channel).
+2. **Upload original files intact + brief context:** Uses `transfer.mjs` (`inspect` + `send`) with `wikidrive_team_post` to upload exact original bytes (`.hwpx`, `.pdf`, `.docx`, `.zip`, `.png`, `.csv`, etc., up to 90 MiB) with a 1–2 line coworker note and brief structured context (`decisions`, `next_steps`, `open_questions`).
+3. **Pull chatroom messages and files to your computer:** Uses `wikidrive_recall` and `wikidrive_download_file` + `transfer.mjs get` to save SHA-256-verified original files to local disk without overwriting existing files.
+
+Every save is quoted in the chat with a clickable My Drive or chat link, and secrets are masked automatically. Request-only with zero background hooks.
 
 ## 한국어 안내
 

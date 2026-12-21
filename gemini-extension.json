@@ -1,12 +1,12 @@
 {
   "name": "wikidrive",
-  "version": "1.9.1",
-  "description": "Choose a WikiDrive chat in Gemini CLI, draft a reply and share it with your team when you are ready.",
+  "version": "2.2.0",
+  "description": "Fast WikiDrive chat and original-file transfer in Gemini CLI: confirm the chat, upload original files intact with brief context, and download room messages or attachments.",
   "mcpServers": {
     "wikidrive": {
       "url": "https://wikidrive.app/mcp",
       "type": "http",
-      "description": "Choose a WikiDrive chat in Gemini CLI, draft a reply and share it with your team when you are ready.",
+      "description": "Fast WikiDrive chat and original-file transfer in Gemini CLI: confirm the chat, upload original files intact with brief context, and download room messages or attachments.",
       "timeout": 30000
     }
   }
